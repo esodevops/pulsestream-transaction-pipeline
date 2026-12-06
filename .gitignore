@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.py[cod]
+.DS_Store
+/data/*
+!/data/.gitkeep
+venv/
+
+.venv/
+
+/.metabase-admin
+sql/
+
